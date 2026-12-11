@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.colorChanger {
+  height: 50vh;
+  width: auto;
+  margin: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+h1 {
+  position: absolute;
+  top: 0;
+  padding: 20px;
+}
+h2 {
+  position: absolute;
+  bottom: 0;
+  width: 30vw;
+}
+
+.box {
+  height: 150px;
+  width: 150px;
+  background-color: black;
+  margin: 20px;
+  border: 2px solid black;
+  cursor: pointer;
+}
+.colorChanger :nth-child(2) {
+  background-color: gray;
+}
+.colorChanger :nth-child(3) {
+  background-color: white;
+}
+.colorChanger :nth-child(4) {
+  background-color: blue;
+}
+.colorChanger :nth-child(5) {
+  background-color: yellow;
+}
+.colorChanger :nth-child(6) {
+  background-color: pink;
+}
+.colorChanger :nth-child(7) {
+  background-color: orange;
+}
+.colorChanger :nth-child(8) {
+  background-color: green;
+}
+.colorChanger :nth-child(9) {
+  background-color: brown;
+}
